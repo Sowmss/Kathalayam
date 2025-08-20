@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', sans-serif;
+  background: linear-gradient(135deg, #f9f7d9, #e0f7fa);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  background: #ff6f61;
+  color: white;
+  font-size: 2rem;
+  padding: 15px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 20px;
+}
+
+.subject-btn {
+  padding: 40px;
+  border-radius: 20px;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.math { background: #ff9800; }
+.physics { background: #3f51b5; }
+.chemistry { background: #009688; }
+.biology { background: #8bc34a; }
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card button {
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.correct { color: green; font-weight: bold; }
+.wrong { color: red; font-weight: bold; }
